@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+/* =========================================
+   BASE STYLES & TYPOGRAPHY
+   ========================================= */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    @apply bg-gradient-to-br from-[#030014] via-[#080711] to-[#0c0a1e] text-slate-300 antialiased min-h-screen relative tracking-wide;
+    font-size: 15px;
+    line-height: 1.625;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    @apply text-white font-extrabold tracking-tight;
+    letter-spacing: -0.015em;
+}
+
+button,
+input,
+textarea,
+select {
+    @apply rounded-xl border border-white/[0.08] bg-white/[0.02] text-white placeholder:text-slate-500 outline-none;
+}
+
+/* =========================================
+   EXPLICIT TYPOGRAPHY SYSTEM
+   ========================================= */
+
+.sidebar-menu-text {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.005em;
+}
+
+.card-title-text {
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.01em !important;
+    line-height: 1.4 !important;
+}
+
+.card-value-text {
+    font-size: 36px !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.025em !important;
+    line-height: 1.15 !important;
+}
+
+.normal-body-text {
+    font-size: 15px !important;
+    line-height: 1.625 !important;
+}
+
+.section-heading-text {
+    font-size: 32px !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.02em !important;
+    line-height: 1.25 !important;
+}
+
+/* =========================================
+   CYBER-GLASS COMPONENTS
+   ========================================= */
+
+.glass-card {
+    @apply bg-white/[0.02] border border-white/[0.06] backdrop-blur-xl shadow-2xl shadow-black/40;
+    border-radius: 18px !important;
+    color: #e2e8f0;
+}
+
+.panel-card {
+    @apply bg-white/[0.03] border border-white/[0.07] text-slate-300 shadow-xl shadow-black/30;
+    border-radius: 18px !important;
+    padding: 1.75rem !important; /* Increased padding */
+}
+
+.dashboard-card {
+    @apply bg-white/[0.03] border border-white/[0.06] text-slate-300 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-indigo-500/10 hover:border-white/[0.12];
+    border-radius: 18px !important;
+    padding: 1.75rem !important; /* Increased padding */
+}
+
+.sidebar-link {
+    @apply flex items-center border border-white/[0.04] bg-white/[0.02] px-5 py-4 text-slate-400 hover:text-white hover:border-white/[0.12] hover:bg-white/[0.04] transition;
+    border-radius: 14px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+}
+
+.sidebar-link.active {
+    @apply bg-indigo-500/10 text-indigo-400 border-indigo-500/30 font-bold;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.15);
+}
+
+.nav-link {
+    @apply text-sm font-semibold text-slate-300 hover:text-white hover:underline transition;
+}
+
+.toast {
+    @apply fixed top-5 right-5 z-50 rounded-2xl p-4 text-sm font-semibold shadow-lg backdrop-blur-md;
+    animation: fadeUp 0.8s ease both;
+}
+.toast.success {
+    @apply bg-emerald-500/15 border border-emerald-500/30 text-emerald-400;
+}
+.toast.error {
+    @apply bg-rose-500/15 border border-rose-500/30 text-rose-400;
+}
+
+/* =========================================
+   BUTTONS & ACCENTS
+   ========================================= */
+
+.button-primary,
+.login-glow,
+.button-auth,
+.button-view-ar,
+.button-course,
+.button-course-physics,
+.button-course-chemistry,
+.button-course-biology,
+.button-course-astronomy,
+.button-course-mathematics,
+.translate-btn,
+.translate-btn--telugu,
+.translate-btn--hindi,
+.translate-btn--english,
+.button-ar-view {
+    @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-bold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:scale-[1.02] hover:shadow-[0_10px_25px_-5px_rgba(99,102,241,0.4)];
+    color: #ffffff !important;
+    border: none !important;
+}
+
+.button-auth,
+.button-primary,
+.login-glow,
+.translate-btn,
+.translate-btn--telugu,
+.translate-btn--hindi,
+.translate-btn--english,
+.button-ar-view,
+.button-view-ar,
+.button-course,
+.button-course-physics,
+.button-course-chemistry,
+.button-course-biology,
+.button-course-astronomy,
+.button-course-mathematics {
+    @apply bg-gradient-to-r from-[#6366f1] to-[#3b82f6] hover:shadow-[0_10px_30px_-5px_rgba(99,102,241,0.5)];
+}
+
+.button-secondary {
+    @apply rounded-full border border-white/[0.08] bg-white/[0.02] px-6 py-3 text-sm font-semibold text-slate-300 hover:border-white/[0.15] hover:bg-white/[0.05] transition;
+    color: #cbd5e1 !important;
+}
+
+.translate-btn.active {
+    @apply ring-2 ring-indigo-500/20 shadow-[0_10px_20px_-5px_rgba(99,102,241,0.2)];
+}
+
+.subject-card-physics {
+    @apply border-cyan-500/30 shadow-[0_20px_50px_-20px_rgba(6,182,212,0.15)];
+}
+
+.subject-card-chemistry {
+    @apply border-amber-500/30 shadow-[0_20px_50px_-20px_rgba(245,158,11,0.15)];
+}
+
+.subject-card-biology {
+    @apply border-emerald-500/30 shadow-[0_20px_50px_-20px_rgba(16,185,129,0.15)];
+}
+
+.subject-card-astronomy {
+    @apply border-violet-500/30 shadow-[0_20px_50px_-20px_rgba(139,92,246,0.15)];
+}
+
+.subject-card-mathematics {
+    @apply border-sky-500/30 shadow-[0_20px_50px_-20px_rgba(14,165,233,0.15)];
+}
+
+/* =========================================
+   UTILITIES & ANIMATIONS
+   ========================================= */
+
+.bg-dark {
+    background-color: #030014;
+}
+
+.bg-hero {
+    background:
+        radial-gradient(circle at top left, rgba(99,102,241,0.08), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(6,182,212,0.06), transparent 40%);
+}
+
+.scrollbar-hide {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.animate-float {
+    animation: float 8s ease-in-out infinite;
+}
+
+.animate-fade-up {
+    animation: fadeUp 0.8s ease both;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================
+   FORMS & INPUTS
+   ========================================= */
+
+.input-glass {
+    @apply w-full rounded-2xl border border-white/[0.08] bg-white/[0.02] px-6 py-4 text-base text-white placeholder:text-slate-500 outline-none transition duration-300;
+}
+
+.input-glass:focus {
+    @apply border-indigo-500/50 bg-white/[0.04] shadow-[0_0_25px_rgba(99,102,241,0.15)];
+}
+
+.form-card {
+    @apply relative overflow-hidden rounded-[2.5rem] border border-white/[0.08] bg-white/[0.02] p-12 backdrop-blur-2xl shadow-2xl shadow-black/50 transition duration-500 hover:shadow-indigo-500/5;
+}
+
+.auth-grid {
+    @apply relative grid gap-10 lg:grid-cols-[1.1fr_0.9fr] items-stretch;
+}
+
+.glass-badge {
+    @apply inline-flex items-center gap-2 rounded-full border border-indigo-400/20 bg-indigo-500/10 px-4 py-2 text-xs uppercase tracking-[0.25em] text-indigo-400 backdrop-blur-xl font-bold;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
+}
+
+.animate-shake {
+    animation: shake 0.4s ease-in-out;
+}
+
+/* =========================================
+   LESSON CARDS TYPOGRAPHY
+   ========================================= */
+
+.lesson-card-title {
+    color: #1f2937 !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+}
+
+.lesson-card-desc {
+    color: #4b5563 !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 15px !important;
+    line-height: 1.625 !important;
+    margin-top: 12px !important;
+}
